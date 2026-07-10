@@ -24,11 +24,11 @@ export default function SettingsPage() {
             <div className="space-y-4">
               <div className="flex justify-between items-center">
                 <span className="text-sm text-cyan-500">CPU CRITICAL TEMP</span>
-                <span className="text-md font-bold text-cyan-200">85.0 °C</span>
+                <span className="text-md font-bold text-cyan-200">30.4°C</span>
               </div>
               <div className="flex justify-between items-center">
                 <span className="text-sm text-cyan-500">NETWORK MAX LOAD</span>
-                <span className="text-md font-bold text-cyan-200">90 %</span>
+                <span className="text-md font-bold text-cyan-200">25 %</span>
               </div>
             </div>
           </div>
